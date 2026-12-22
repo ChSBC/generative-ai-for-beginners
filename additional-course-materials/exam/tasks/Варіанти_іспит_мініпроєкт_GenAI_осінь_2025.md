@@ -21,7 +21,7 @@
 13. **Веб-браузери**: Згенеруйте 3 браузери (Chrome, Firefox, Safari) у JSON `{name, engine, speed, extensions}`. Додайте по 1 сильній/слабкій стороні.
 14. **Бази даних**: Згенеруйте 3 типи БД (SQLite, MySQL, MongoDB) у JSON `{type, scalability, query_language, use_cases}`. Порівняйте під WEB-проєкт.
 15. **Офісні пакети**: Опишіть 3 пакети (MS Office, LibreOffice, Google Docs) у JSON `{suite, features, collaboration, cost}`. Порівняйте колаборацію.
-16. **Антивіруси**: Створіть JSON для 3 антивірусів (Kaspersky, Windows Defender, Avast) `{name, detection_rate, system_impact, price}`. Додайте застереження.
+16. **Антивіруси**: Створіть JSON для 3 антивірусів (ESET, Windows Defender, Avast) `{name, detection_rate, system_impact, price}`. Додайте застереження.
 17. **Відеоконференції**: Опишіть 3 платформи (Zoom, Teams, Google Meet) у JSON `{platform, max_participants, quality, price}`. Порівняйте для навчання.
 18. **Контейнери**: Створіть JSON для 3 технологій (Docker, Podman, LXC) `{name, ease_of_use, performance, security}`. Порівняйте «простота/безпека».
 19. **Віртуалізація**: Опишіть 3 рішення (VMware, VirtualBox, Hyper-V) у JSON `{software, performance, features, cost}`. Додайте рекомендацію.
